@@ -1,7 +1,7 @@
 
 cask "diskfern" do
-  version "1.0.3"
-  sha256 "4a092b3278e2358516f42c2ea0715d309155ee39c85f86b6015eec54c283ce98"
+  version "1.0.2"
+  sha256 "79e57497158a3882d9e934e14aaca1d722e80cf08c5dde949cf265e07222e736"
 
   url "https://downloads.diskfern.com/releases/4a/4a092b3278e2358516f42c2ea0715d309155ee39c85f86b6015eec54c283ce98/Diskfern-1.0.3-7.dmg"
   name "Diskfern"
