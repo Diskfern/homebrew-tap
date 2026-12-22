@@ -1,9 +1,9 @@
 
 cask "diskfern" do
-  version "1.0.2"
-  sha256 "730b5e47a9cd27a5128fe90451253f88a6898e0f1c56600f92ed11aa12f4b1d1"
+  version "1.0.3"
+  sha256 "4a092b3278e2358516f42c2ea0715d309155ee39c85f86b6015eec54c283ce98"
 
-  url "https://downloads.diskfern.com/releases/#{version}/Diskfern-#{version}.dmg"
+  url "https://downloads.diskfern.com/releases/4a/4a092b3278e2358516f42c2ea0715d309155ee39c85f86b6015eec54c283ce98/Diskfern-1.0.3-7.dmg"
   name "Diskfern"
   desc "Mac disk space analyzer"
   homepage "https://www.diskfern.com/"
